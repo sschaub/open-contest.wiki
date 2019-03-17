@@ -7,7 +7,7 @@ To setup a development environment for open-contest:
    cd ~
    git clone https://github.com/sschaub/open-contest
    ```
-3. Make changes to code in ~/open-contest.
+3. Make changes to code in ~/open-contest/src/main using your favorite Python editor.
 4. To test changes, run the open-contest server as follows:
    ```
    bash ~/open-contest/test.sh
