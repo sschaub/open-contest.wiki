@@ -26,3 +26,4 @@ Visual Studio Code has a nice Python plugin. To get code completion, follow thes
    cd ~
    PYTHONPATH=~ code
    ```
+3. Choose File > Open Folder and select the open-contest/src/main folder.
