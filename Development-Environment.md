@@ -1,6 +1,7 @@
 To setup a development environment for open-contest:
 
 1. Follow the instructions in the top-level README.md to install open-contest. Ensure that it runs successfully.
+   I have used Ubuntu 18.04, and installed Docker following [these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04).
 2. Clone the open-source project to (ex.) your home directory.
    ```
    cd ~
