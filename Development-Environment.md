@@ -15,13 +15,13 @@ To setup a development environment for open-contest:
    
 ## Using Visual Studio Code
 
-Visual Studio Code has a nice Python plugin. To get code completion, follow these steps:
+Visual Studio Code has a nice Python plugin. To get code completion in VS Code, follow these steps:
 
-1. Create a soft link named code to the open-contest/src/main folder:
+1. Create a soft link named `code` to the open-contest/src/main folder:
    ```
    ln -s ~/open-contest/src/main ~/code
    ```
-2. Start VS Code as follows:
+2. Start VS Code with the PYTHONPATH environment variable pointing to the folder containing the code link, as follows:
    ```
    cd ~
    PYTHONPATH=~ code
